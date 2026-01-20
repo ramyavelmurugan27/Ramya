@@ -1,0 +1,82 @@
+public class UsernameDisplay {
+
+    public static void main(String[] args) {
+
+        // Declare and initialize username
+        String username = "Ramya123";
+
+        // Display original username
+        System.out.println("Original username: " + username);
+
+        // Extract first 4 characters using substring
+        String shortName = username.substring(0, 4);
+
+        // Display extracted username
+        System.out.println("Displayed username: " + shortName);
+
+    }
+}
+Original username: Ramya123
+Displayed username: Ramy
+import java.util.Arrays;
+
+public class StudentSort {
+
+    public static void main(String[] args) {
+
+        // Declare and initialize student names
+        String[] students = {"Sita", "Ram", "Anita", "Kiran"};
+
+        // Display original order
+        System.out.println("Before sorting:");
+        for (String name : students) {
+            System.out.println(name);
+        }
+
+        // Sort the array alphabetically
+        Arrays.sort(students);
+
+        // Display sorted order
+        System.out.println("After sorting:");
+        for (String name : students) {
+            System.out.println(name);
+        }
+
+    }
+}
+Before sorting:
+Sita
+Ram
+Anita
+Kiran
+After sorting:
+Anita
+Kiran
+Ram
+Sita
+public class MonthlySales {
+
+    public static void main(String[] args) {
+
+        // Monthly sales data of branch 1
+        int[] branchOneSales = {1000, 2000, 3000};
+
+        // Monthly sales data of branch 2
+        int[] branchTwoSales = {1500, 2500, 3500};
+
+        // Array to store total sales
+        int[] totalSales = new int[branchOneSales.length];
+
+        // Add sales of both branches
+        for (int i = 0; i < branchOneSales.length; i++) {
+            totalSales[i] = branchOneSales[i] + branchTwoSales[i];
+        }
+
+        // Display total monthly sales
+        System.out.println("Total monthly sales:");
+        for (int sale : totalSales) {
+            System.out.println(sale);
+        }
+
+    }
+}
